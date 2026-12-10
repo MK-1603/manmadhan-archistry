@@ -1,0 +1,14 @@
+# Local operating-system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+~$*
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
